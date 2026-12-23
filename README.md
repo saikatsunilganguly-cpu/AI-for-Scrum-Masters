@@ -110,8 +110,8 @@ AI-for-Scrum-Masters/
 ## Related repositories
 
 - [Scrum-Master-Playbook](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook): the people side, including my 5-3-5 Relationship Framework
-- [Agile-Metrics-Lab](https://github.com/saikatsunilganguly-cpu/Agile-Metrics-Lab): how I measure flow and delivery health
-- [Agile-Retrospective-Toolkit](https://github.com/saikatsunilganguly-cpu/Agile-Retrospective-Toolkit): 50+ retro formats, including AI-assisted retros
+- [Ask My Playbook](https://github.com/saikatsunilganguly-cpu/ask-my-playbook): ask that playbook a question and get a cited answer ([try it live](https://ask-my-playbook.streamlit.app))
+- [RoboDad-Delivery-Dashboard](https://github.com/saikatsunilganguly-cpu/RoboDad-Delivery-Dashboard): flow, velocity and forecasting on a real product's Jira board ([see it live](https://saikatsunilganguly-cpu.github.io/RoboDad-Delivery-Dashboard/))
 
 ## Licence
 
