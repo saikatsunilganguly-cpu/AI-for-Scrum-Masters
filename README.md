@@ -24,7 +24,7 @@ My operating rule: **AI does the reading. The Scrum Master does the listening.**
 | [Sprint Risk Detector](sprint-risk-detector/) | Risks surface in week 2, when it's too late to act | Mid-sprint risk scan in ~10 min instead of ~45 |
 | [Retro Summary Assistant](retro-summary-assistant/) | Retro notes pile up; patterns across sprints get lost | Theme analysis across 6 sprints in one pass |
 | [Backlog Refinement Assistant](backlog-refinement-assistant/) | Stories arrive vague, oversized, untestable | Pre-refinement quality check before the session |
-| [Prompt Library](prompt-library/) | Blank-page problem for 7 recurring Scrum Master jobs | 68 tested prompts |
+| [Prompt Library](prompt-library/) | Blank-page problem for 7 recurring Scrum Master jobs | 68 prompts |
 | [Agent Kit](agent-kit/) | "We want AI agents, but how do we trust them?" | Four ready-to-use agent charters, the Agent Onboarding Canvas and the Autonomy Ladder |
 | [Responsible AI Guardrails](guardrails/responsible-ai-for-agile-teams.md) | "Can I paste this into ChatGPT?" | Clear red/amber/green data rules |
 | [Case study: halving review wait time](case-studies/reducing-review-wait-with-ai.md) | Real outcome from AI adoption on a billing team | Evidence, not theory |

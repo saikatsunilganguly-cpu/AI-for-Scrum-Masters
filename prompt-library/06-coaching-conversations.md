@@ -4,8 +4,8 @@ These prepare **you**. They do not replace listening. Never paste private 1:1 co
 
 ### 1. Prepare a 5-3-5 one-to-one
 ```text
-I'm preparing a 13-minute 1:1 using the 5-3-5 structure: 5 minutes on the person, 3 on work,
-5 on how I can help them. Context (anonymised): {ROLE, RECENT EVENTS}. Suggest open questions for each part
+I'm preparing a 1:1 using 5-3-5, which caps how much I talk: at most 5 minutes on the person, 3 on the work,
+5 on how I can help them. It isn't an agenda; the rest of the time is theirs and I listen. Context (anonymised): {ROLE, RECENT EVENTS}. Suggest open questions for each part
 that don't feel scripted.
 ```
 ### 2. Coaching a new Product Owner

@@ -73,7 +73,7 @@ Your team has a working agreement. Your agent should have one too. It covers *ho
 
 ## 4. Team Context: the 5-3-5 Map
 
-A new team member needs to know who they're working for. So does an agent. Use the **5-3-5** structure:
+A new team member needs to know who they're working for. So does an agent. Use the team-level version of **5-3-5** (the [one-to-one version](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook/blob/main/frameworks/5-3-5-relationship-framework.md) is a cap on how much I talk):
 
 | | Who | What the agent needs to know |
 |---|---|---|

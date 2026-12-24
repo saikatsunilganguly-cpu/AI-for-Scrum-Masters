@@ -35,7 +35,3 @@ flowchart LR
 - **Measure the wait, not the work.** Most delay lives in queues.
 - **AI adoption is a change-management problem**, not a tooling problem: licences, policy, time to learn and psychological safety to experiment.
 - **Tie learning to growth conversations**, or it never happens.
-
-## Interview talking point
-
-> "Our lead time was about ten days, and half of it was code waiting for one overloaded reviewer. I made the queue visible, got AI licences approved, and built AI upskilling into our bi-weekly growth conversations. The review wait dropped by about half. And the senior reviewer spent his time on design and risk instead of typos."

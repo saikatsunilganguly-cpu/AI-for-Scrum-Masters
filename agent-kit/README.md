@@ -50,7 +50,7 @@ I've spent 15+ years in software delivery as a Scrum Master, Delivery Manager, a
 
 What I learned is that AI adoption is a people and delivery problem first and a technology problem second. The same habits that make a good team work (clear goals, clear roles, agreed ways of working, earned trust) are what make a good agent work.
 
-My leadership principle is **5-3-5**: the people doing the work come first, leadership and alignment sit in the middle, and stakeholders and customers close the loop. Every agent in this kit is measured against it. If it doesn't give time back to the team, it isn't worth building.
+My leadership principle is **5-3-5**. In one-to-ones it's a [cap on how much I talk](https://github.com/saikatsunilganguly-cpu/Scrum-Master-Playbook/blob/main/frameworks/5-3-5-relationship-framework.md). This kit uses the team-level version: the people doing the work come first, leadership and alignment sit in the middle, and stakeholders and customers close the loop. Every agent in this kit is measured against it. If it doesn't give time back to the team, it isn't worth building.
 
 ---
 
