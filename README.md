@@ -2,7 +2,7 @@
 
 > Practical, governed ways for Scrum Masters to use AI to spot delivery risk earlier, run sharper retrospectives and refine backlogs faster, without handing judgement to a machine.
 
-**Maintained by Saikat Ganguly** · Manager, Agile Delivery · PMP · PMI-ACP · CSP-SM · SAFe RTE
+**Maintained by Saikat Ganguly** · Manager, Agile Delivery · PMP · PMI-ACP · CSP-SM · A-CSM · SAFe RTE · Nebius AI Leader
 Built from delivery work in banking, retirement & wealth, and eCommerce/billing teams.
 
 ---
@@ -115,4 +115,6 @@ AI-for-Scrum-Masters/
 
 ## Licence
 
-Content is shared under CC BY 4.0. Use it, adapt it, credit it.
+Content is shared under [CC BY 4.0](LICENSE). Use it, adapt it, credit it.
+
+Built with AI assistance; I own the decisions and review.
